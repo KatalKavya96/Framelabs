@@ -1,0 +1,24 @@
+{
+  "name": "framelabs",
+  "version": "1.0.0",
+  "description": "FrameLabs is a collaborative engineering diagram workspace for developers, teams, and technical leads to design, document, and evolve software systems visually.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KatalKavya96/Framelabs.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/KatalKavya96/Framelabs/issues"
+  },
+  "homepage": "https://github.com/KatalKavya96/Framelabs#readme"
+}
